@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adtrix Technology | CCTV, ELV Security &amp; IT Solutions in Lucknow</title>
+  <meta name="description" content="Adtrix Technology Pvt Ltd, Lucknow: CCTV surveillance, access control, fire alarm, networking, EPABX and complete ELV services, plus ERP, web and mobile app development.">
+  <link rel="icon" type="image/svg+xml" href="images/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ ICON SPRITE (inline so the page works offline from disk) ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.2C16.7 2.1 15.6 2 14.4 2 11.8 2 10 3.6 10 6.5v2H7.3V12H10v10h4V12h2.8l.4-3.5z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24" fill="currentColor"><path d="M3 21c3 0 7-1 7-8V5H3v8h4c0 4-2 5-4 5zm11 0c3 0 7-1 7-8V5h-7v8h4c0 4-2 5-4 5z"/></symbol>
+    <!-- services -->
+    <symbol id="i-erp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 17.5h7M17.5 14v7"/></symbol>
+    <symbol id="i-web" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M9.5 8 7 10l2.5 2M14.5 8l2.5 2-2.5 2"/></symbol>
+    <symbol id="i-mobile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 12 10 5 10-5"/><path d="m2 17 10 5 10-5"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/><path d="M15 8h5v5"/></symbol>
+    <symbol id="i-cctv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9 17 4.5l1.8 5.7L4.3 14.7z"/><path d="M18.8 10.2 21.5 9.4"/><path d="M9 13.2l1.4 3.8H5"/><path d="M5 14.5V20"/><circle cx="14.4" cy="7.8" r=".9"/></symbol>
+    <symbol id="i-finger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10a2 2 0 0 0-2 2c0 3-.6 5.6-2 8"/><path d="M14 12c0 3-.5 6-1.5 9"/><path d="M6.3 7.5A7 7 0 0 1 19 12c0 2.3-.2 4.4-.6 6.4"/><path d="M5 12c0 1.6-.2 3-.7 4.3"/><path d="M8.6 5.3A7 7 0 0 1 12 4.5"/><path d="M10.2 15.5c-.3 1.6-.8 3-1.5 4.5"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1.1-2.1-.2-4.1 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.2.4-2.3 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5.5M5 17v-3.5h14V17"/></symbol>
+    <symbol id="i-epabx" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8c0-2 3.5-4 8-4s8 2 8 4v1.5a1 1 0 0 1-1 1h-2.5a1 1 0 0 1-1-1V8H8.5v1.5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M6 12.5 4.5 20h15L18 12.5"/><circle cx="12" cy="16" r="1.6"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17"/><path d="M3 21h18"/><circle cx="12" cy="8.5" r="1.6"/><path d="M12 11v4.5M10 21l2-5.5 2 5.5"/></symbol>
+    <symbol id="i-gate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21h20M4 21V5M20 21V5M4 9h16M4 15h16M9 9v12M14.5 9v12"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/></symbol>
+    <symbol id="i-speaker" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4a1 1 0 0 0 1 1h3l6 4V5L7 9H4a1 1 0 0 0-1 1z"/><path d="M17 8.5a5 5 0 0 1 0 7M19.5 6a8.5 8.5 0 0 1 0 12"/></symbol>
+    <symbol id="i-doorphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><rect x="8" y="5" width="8" height="6" rx="1"/><circle cx="12" cy="16" r="2"/></symbol>
+    <symbol id="i-display" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="13" rx="2"/><path d="M12 16v4M8 21h8"/><path d="m7 12 3-3 2 2 4-4"/></symbol>
+    <!-- products -->
+    <symbol id="i-nvr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="2"/><path d="M6 12h.01M9 12h.01M14 11h5M14 13h5"/></symbol>
+    <symbol id="i-switch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 13v2M10 13v2M14 13v2M18 13v2M6 9.5h4"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17v-4l2-5a2 2 0 0 1 1.9-1.4h10.2A2 2 0 0 1 19 8l2 5v4h-2M5 17H3M9 17h6"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M3.5 12.5h17"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></symbol>
+    <!-- industries -->
+    <symbol id="i-bank" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10"/><path d="m2 10 10-6 10 6z"/></symbol>
+    <symbol id="i-campus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></symbol>
+    <symbol id="i-health" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/><path d="M12 9v6M9 12h6"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21h20M3 21V11l5 3v-3l5 3v-3l5 3V4h3v17"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7S5 10 5 14.5a7 7 0 0 0 14 0C19 10 12 2.7 12 2.7z"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="1"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
+    <symbol id="i-traffic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="3"/><circle cx="12" cy="7" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="12" cy="17" r="1.5"/></symbol>
+    <symbol id="i-bus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16M8 21v-3M16 21v-3M8 14.5h.01M16 14.5h.01"/></symbol>
+    <!-- misc -->
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 16a2 2 0 0 1-2 2h-1v-6h3zM3 16a2 2 0 0 0 2 2h1v-6H3z"/><path d="M19 18c0 2-2 3-5 3"/></symbol>
+    <symbol id="i-rupee" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3a5 5 0 0 0 0-10"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 4 10 15 15 0 0 1-4 10 15 15 0 0 1-4-10 15 15 0 0 1 4-10z"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+    <symbol id="i-office" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
+    <symbol id="i-cog" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19 7-7 3 3-7 7z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18z"/><path d="m2 2 7.6 7.6"/><circle cx="11" cy="11" r="2"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></symbol>
+  </defs>
+</svg>
+
+<!-- ================= TOP BAR ================= -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <ul class="topbar__info">
+      <li><svg class="ic"><use href="#i-pin"/></svg> 2/283 Sector-O, Mansarover, Lucknow</li>
+      <li><svg class="ic"><use href="#i-mail"/></svg> <a href="mailto:adtrixtechnology@gmail.com">adtrixtechnology@gmail.com</a></li>
+      <li class="hide-md"><svg class="ic"><use href="#i-clock"/></svg> Mon – Sat : 9:00 AM – 7:00 PM</li>
+    </ul>
+    <div class="topbar__right">
+      <a class="topbar__phone" href="tel:+918889642916"><svg class="ic"><use href="#i-phone"/></svg> +91 88896 42916</a>
+      <div class="social">
+        <a href="#" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+        <a href="#" aria-label="X / Twitter"><svg><use href="#i-x"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= HEADER ================= -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#" class="logo" aria-label="Adtrix Technology home">
+      <span class="logo__text"><strong>ADTRIX</strong><small>Technology</small></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul class="nav__list">
+        <li><a href="#" class="nav__link is-active">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li class="has-drop">
+          <button class="nav__link" aria-expanded="false">Products <svg class="ic-sm"><use href="#i-chev"/></svg></button>
+          <ul class="drop">
+            <li><a href="#products"><svg><use href="#i-cctv"/></svg>CCTV Cameras</a></li>
+            <li><a href="#products"><svg><use href="#i-nvr"/></svg>Network Video Recorders</a></li>
+            <li><a href="#products"><svg><use href="#i-switch"/></svg>PoE &amp; Ethernet Switches</a></li>
+            <li><a href="#products"><svg><use href="#i-car"/></svg>Car Dashcams</a></li>
+            <li><a href="#products"><svg><use href="#i-lock"/></svg>Smart Door Locks</a></li>
+          </ul>
+        </li>
+        <li class="has-drop">
+          <button class="nav__link" aria-expanded="false">IT Development <svg class="ic-sm"><use href="#i-chev"/></svg></button>
+          <ul class="drop">
+            <li><a href="#services"><svg><use href="#i-erp"/></svg>ERP Development</a></li>
+            <li><a href="#services"><svg><use href="#i-web"/></svg>Web Design &amp; Development</a></li>
+            <li><a href="#services"><svg><use href="#i-mobile"/></svg>Mobile App Development</a></li>
+            <li><a href="#services"><svg><use href="#i-layers"/></svg>Security Software Integration</a></li>
+            <li><a href="#services"><svg><use href="#i-chart"/></svg>Digital Marketing</a></li>
+          </ul>
+        </li>
+        <li class="has-drop">
+          <button class="nav__link" aria-expanded="false">ELV Services <svg class="ic-sm"><use href="#i-chev"/></svg></button>
+          <ul class="drop drop--wide">
+            <li><a href="#services"><svg><use href="#i-cctv"/></svg>CCTV Surveillance System</a></li>
+            <li><a href="#services"><svg><use href="#i-finger"/></svg>Biometric Attendance &amp; Access Control</a></li>
+            <li><a href="#services"><svg><use href="#i-flame"/></svg>Fire Detection &amp; Alarm System</a></li>
+            <li><a href="#services"><svg><use href="#i-network"/></svg>Data Networking System</a></li>
+            <li><a href="#services"><svg><use href="#i-epabx"/></svg>EPABX &amp; Intercom System</a></li>
+            <li><a href="#services"><svg><use href="#i-scan"/></svg>Metal Detector System</a></li>
+            <li><a href="#services"><svg><use href="#i-gate"/></svg>Gate Automation System</a></li>
+            <li><a href="#services"><svg><use href="#i-server"/></svg>IT Infrastructure &amp; Server Management</a></li>
+            <li><a href="#services"><svg><use href="#i-speaker"/></svg>Public Address System</a></li>
+            <li><a href="#services"><svg><use href="#i-doorphone"/></svg>Video Door Phone System</a></li>
+            <li><a href="#services"><svg><use href="#i-display"/></svg>Interactive Display Panels</a></li>
+          </ul>
+        </li>
+        <li class="has-drop">
+          <button class="nav__link" aria-expanded="false">Solutions <svg class="ic-sm"><use href="#i-chev"/></svg></button>
+          <ul class="drop drop--wide">
+            <li><a href="#industries"><svg><use href="#i-bank"/></svg>Banking</a></li>
+            <li><a href="#industries"><svg><use href="#i-campus"/></svg>Campus &amp; Education</a></li>
+            <li><a href="#industries"><svg><use href="#i-health"/></svg>Healthcare</a></li>
+            <li><a href="#industries"><svg><use href="#i-factory"/></svg>Industrial</a></li>
+            <li><a href="#industries"><svg><use href="#i-drop"/></svg>Oil &amp; Gas</a></li>
+            <li><a href="#industries"><svg><use href="#i-building"/></svg>Real Estate</a></li>
+            <li><a href="#industries"><svg><use href="#i-bag"/></svg>Retail</a></li>
+            <li><a href="#industries"><svg><use href="#i-traffic"/></svg>Smart Traffic</a></li>
+            <li><a href="#industries"><svg><use href="#i-bus"/></svg>Transport</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+      <a href="#quote" class="btn btn--primary nav__cta-mobile">Get a Free Quote</a>
+    </nav>
+
+    <div class="header__actions">
+      <a href="#quote" class="btn btn--primary btn--sm header__cta">Get a Free Quote</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HERO SLIDER ================= -->
+<section class="hero" aria-label="Highlights">
+  <div class="hero__slides">
+    <div class="hero__slide is-active" style="background-image:url('images/hero-cctv.jpg')">
+      <div class="container hero__content">
+        <span class="eyebrow eyebrow--light">CCTV &amp; Electronic Security</span>
+        <h1>Complete Security &amp; Surveillance Solutions You Can Trust</h1>
+        <p>HD CCTV, access control, fire alarms and networking. Adtrix designs, installs and maintains security systems that protect homes, offices and industries around the clock.</p>
+        <div class="hero__btns">
+          <a href="#quote" class="btn btn--accent">Get a Free Site Survey <svg class="ic"><use href="#i-arrow"/></svg></a>
+          <a href="#services" class="btn btn--ghost">Explore Services</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero__slide" style="background-image:url('images/hero-elv.jpg')">
+      <div class="container hero__content">
+        <span class="eyebrow eyebrow--light">ELV &amp; Fire Safety Systems</span>
+        <h1>One Partner for Every Low-Voltage System in Your Building</h1>
+        <p>Fire detection, PA systems, EPABX, gate automation and video door phones. One certified team plans, wires and commissions all of it.</p>
+        <div class="hero__btns">
+          <a href="#quote" class="btn btn--accent">Talk to an Expert <svg class="ic"><use href="#i-arrow"/></svg></a>
+          <a href="#services" class="btn btn--ghost">View ELV Services</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero__slide" style="background-image:url('images/hero-it.jpg')">
+      <div class="container hero__content">
+        <span class="eyebrow eyebrow--light">IT Development</span>
+        <h1>Smart Software That Helps Your Business Grow</h1>
+        <p>Custom ERP, websites, mobile apps and security software integration, built to be secure, fast and ready to scale with you.</p>
+        <div class="hero__btns">
+          <a href="#quote" class="btn btn--accent">Start Your Project <svg class="ic"><use href="#i-arrow"/></svg></a>
+          <a href="#services" class="btn btn--ghost">IT Services</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <button class="hero__arrow hero__arrow--prev" aria-label="Previous slide"><svg><use href="#i-arrow-l"/></svg></button>
+  <button class="hero__arrow hero__arrow--next" aria-label="Next slide"><svg><use href="#i-arrow"/></svg></button>
+  <div class="hero__dots" role="tablist"></div>
+</section>
+
+<!-- ================= AUTOMATION HIGHLIGHTS ================= -->
+<section class="highlights">
+  <div class="container highlights__grid">
+    <article class="hl-card reveal">
+      <div class="hl-card__icon"><svg><use href="#i-home"/></svg></div>
+      <div>
+        <h3>Smart Home Automation</h3>
+        <p>Smart lighting, CCTV, video door phones and smart locks that you control from your phone.</p>
+      </div>
+    </article>
+    <article class="hl-card reveal">
+      <div class="hl-card__icon"><svg><use href="#i-office"/></svg></div>
+      <div>
+        <h3>Office Automation</h3>
+        <p>Access control, attendance, surveillance and communication working together on one system.</p>
+      </div>
+    </article>
+    <article class="hl-card reveal">
+      <div class="hl-card__icon"><svg><use href="#i-cog"/></svg></div>
+      <div>
+        <h3>Industrial Automation</h3>
+        <p>Plant-wide monitoring, safety systems and IoT integration for factories and warehouses.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="about section" id="about">
+  <div class="container about__grid">
+    <div class="about__media reveal">
+      <img class="about__img-main" src="images/about.jpg" alt="Adtrix team discussing a client project">
+      <img class="about__img-sub" src="images/technician.jpg" alt="Adtrix technician at work">
+      <!-- PLACEHOLDER: confirm number with client -->
+      <div class="about__badge"><strong>24/7</strong><span>Support &amp; AMC</span></div>
+    </div>
+    <div class="about__text reveal">
+      <span class="eyebrow">About Adtrix Technology</span>
+      <h2>IT Development &amp; Electronic Security, Under One Roof</h2>
+      <p class="lead">Adtrix Technology Private Limited is a Lucknow-based technology company that helps homes, businesses and institutions become <strong>safer, smarter and more efficient</strong>.</p>
+      <p>We combine practical, on-site security expertise with in-house software development. That means your CCTV, access control, fire safety and networking work together with the software that runs your business, all supported by one accountable team.</p>
+      <ul class="checklist">
+        <li><svg><use href="#i-check"/></svg>Free site survey &amp; system design</li>
+        <li><svg><use href="#i-check"/></svg>Genuine, branded equipment</li>
+        <li><svg><use href="#i-check"/></svg>Certified installation team</li>
+        <li><svg><use href="#i-check"/></svg>AMC &amp; quick after-sales support</li>
+      </ul>
+      <div class="about__cta">
+        <a href="#" class="btn btn--primary">More About Us <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a href="tel:+918889642916" class="about__call">
+          <span class="about__call-ic"><svg><use href="#i-phone"/></svg></span>
+          <span><small>Call us anytime</small><strong>+91 88896 42916</strong></span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- PLACEHOLDER STATS: replace with the client's real numbers -->
+  <div class="container">
+    <div class="stats reveal">
+      <div class="stat"><strong data-count="350">0</strong><span>Projects Completed</span></div>
+      <div class="stat"><strong data-count="200">0</strong><span>Happy Clients</span></div>
+      <div class="stat"><strong data-count="16" data-suffix="">0</strong><span>Specialised Services</span></div>
+      <div class="stat"><strong data-count="9" data-suffix="">0</strong><span>Industries Served</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES (TABS) ================= -->
+<section class="services section section--alt" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">What We Do</span>
+      <h2>Our Services</h2>
+      <p>Everything from the first CCTV camera to the last line of code, delivered by one team that takes full responsibility.</p>
+    </div>
+
+    <div class="tabs reveal" role="tablist">
+      <button class="tab is-active" role="tab" aria-selected="true" data-tab="elv"><svg><use href="#i-shield"/></svg> ELV &amp; Security Services</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="it"><svg><use href="#i-web"/></svg> IT Development Services</button>
+    </div>
+
+    <div class="tab-panel is-active" id="tab-elv" role="tabpanel">
+      <div class="svc-grid">
+        <article class="svc"><div class="svc__icon"><svg><use href="#i-cctv"/></svg></div><h3>CCTV Surveillance System</h3><p>HD and IP cameras with remote viewing on mobile, night vision and smart motion alerts.</p><a href="#" class="svc__link">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="svc"><div class="svc__icon"><svg><use href="#i-finger"/></svg></div><h3>Biometric Attendance &amp; Access Control</h3><p>Fingerprint, face and card-based systems for accurate attendance and restricted entry.</p><a href="#" class="svc__link">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="svc"><div class="svc__icon"><svg><use href="#i-flame"/></svg></div><h3>Fire Detection &amp; Alarm System</h3><p>Addressable and conventional fire alarm panels, smoke and heat detectors, hooters and MCPs.</p><a href="#" class="svc__link">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="svc"><div class="svc__icon"><svg><use href="#i-network"/></svg></div><h3>Data Networking System</h3><p>Structured cabling, Wi-Fi, fibre and LAN design for fast, reliable and secure connectivity.</p><a href="#" class="svc__link">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="svc"><div class="svc__icon"><svg><use href="#i-epabx"/></svg></div><h3>EPABX &amp; Intercom System</h3><p>Analog, digital and IP-PBX setups for smooth internal calls and front-desk management.</p><a href="#" class="svc__link">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="svc"><div class="svc__icon"><svg><use href="#i-scan"/></svg></div><h3>Metal Detector System</h3><p>Door-frame and hand-held metal detectors for offices, schools, events and secure zones.</p><a href="#" class="svc__link">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="svc"><div class="svc__icon"><svg><use href="#i-gate"/></svg></div><h3>Gate Automation System</h3><p>Sliding and swing gate motors, boom barriers and RFID entry for hands-free access.</p><a href="#" class="svc__link">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="svc"><div class="svc__icon"><svg><use href="#i-server"/></svg></div><h3>IT Infrastructure &amp; Server Management</h3><p>Server setup, racks, backups, storage and proactive monitoring that keeps your business running.</p><a href="#" class="svc__link">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="svc"><div class="svc__icon"><svg><use href="#i-speaker"/></svg></div><h3>Public Address System</h3><p>Zoned PA and background music systems for announcements, paging and emergency alerts.</p><a href="#" class="svc__link">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="svc"><div class="svc__icon"><svg><use href="#i-doorphone"/></svg></div><h3>Video Door Phone System</h3><p>See, speak to and verify visitors before you open the door, at home or at the office.</p><a href="#" class="svc__link">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="svc"><div class="svc__icon"><svg><use href="#i-display"/></svg></div><h3>Interactive Display Panels</h3><p>Touch-enabled smart boards for classrooms, boardrooms and collaborative presentations.</p><a href="#" class="svc__link">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="svc svc--cta"><h3>Need a custom security plan?</h3><p>Our engineers will visit your site and recommend the right system for your budget.</p><a href="#quote" class="btn btn--accent btn--sm">Book Free Survey</a></article>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-it" role="tabpanel" hidden>
+      <div class="svc-grid">
+        <article class="svc"><div class="svc__icon"><svg><use href="#i-erp"/></svg></div><h3>ERP Development</h3><p>Custom ERP that brings inventory, HR, accounts, sales and operations together on one platform.</p><a href="#" class="svc__link">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="svc"><div class="svc__icon"><svg><use href="#i-web"/></svg></div><h3>Web Design &amp; Development</h3><p>Fast, responsive and SEO-ready websites and web portals that turn visitors into customers.</p><a href="#" class="svc__link">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="svc"><div class="svc__icon"><svg><use href="#i-mobile"/></svg></div><h3>Mobile App Development</h3><p>Android and iOS apps with smooth UX, secure backends and easy-to-manage admin panels.</p><a href="#" class="svc__link">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="svc"><div class="svc__icon"><svg><use href="#i-layers"/></svg></div><h3>Security Software Integration</h3><p>Connect CCTV, access control and alarms to one dashboard with real-time alerts and reports.</p><a href="#" class="svc__link">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="svc"><div class="svc__icon"><svg><use href="#i-chart"/></svg></div><h3>Digital Marketing</h3><p>SEO, social media, Google Ads and content marketing focused on measurable leads and ROI.</p><a href="#" class="svc__link">Learn more <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="svc svc--cta"><h3>Have a software idea?</h3><p>Share your requirement and get a free consultation and project estimate.</p><a href="#quote" class="btn btn--accent btn--sm">Discuss Your Project</a></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRODUCTS ================= -->
+<section class="products section" id="products">
+  <div class="container">
+    <div class="section-head section-head--split reveal">
+      <div>
+        <span class="eyebrow">Our Products</span>
+        <h2>Genuine Security Products at the Right Price</h2>
+      </div>
+      <a href="#" class="btn btn--outline">View All Products <svg class="ic"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="prod-grid">
+      <article class="prod reveal">
+        <div class="prod__icon"><svg><use href="#i-cctv"/></svg></div>
+        <h3>CCTV Cameras</h3>
+        <div class="chips"><span>2 MP</span><span>4 MP</span><span>5 MP</span><span>6 MP</span><span>8 MP</span></div>
+        <p>Network (IP) cameras in bullet, dome and PTZ styles.</p>
+      </article>
+      <article class="prod reveal">
+        <div class="prod__icon"><svg><use href="#i-nvr"/></svg></div>
+        <h3>Network Video Recorders</h3>
+        <div class="chips"><span>4 CH</span><span>8 CH</span><span>16 CH</span><span>32 CH</span><span>64 CH</span><span>128 CH</span></div>
+        <p>Reliable NVRs for small shops up to large campuses.</p>
+      </article>
+      <article class="prod reveal">
+        <div class="prod__icon"><svg><use href="#i-switch"/></svg></div>
+        <h3>PoE &amp; Ethernet Switches</h3>
+        <div class="chips"><span>4 Port</span><span>8 Port</span><span>16 Port</span><span>24 Port</span><span>Ethernet</span></div>
+        <p>Power and data over a single cable for clean installations.</p>
+      </article>
+      <article class="prod reveal">
+        <div class="prod__icon"><svg><use href="#i-car"/></svg></div>
+        <h3>Car Dashcams</h3>
+        <div class="chips"><span>Front</span><span>Front + Rear</span><span>Wi-Fi</span></div>
+        <p>Record every journey in HD for safety and insurance claims.</p>
+      </article>
+      <article class="prod reveal">
+        <div class="prod__icon"><svg><use href="#i-lock"/></svg></div>
+        <h3>Smart Door Locks</h3>
+        <div class="chips"><span>Fingerprint</span><span>PIN</span><span>RFID</span><span>App</span></div>
+        <p>Keyless locks for homes, offices and hotel rooms.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= INDUSTRIES ================= -->
+<section class="industries section section--dark" id="industries">
+  <div class="container">
+    <div class="section-head section-head--light reveal">
+      <span class="eyebrow eyebrow--light">Solutions</span>
+      <h2>Industries We Secure &amp; Empower</h2>
+      <p>Every sector has its own risks and workflows, so we design solutions to fit yours.</p>
+    </div>
+    <div class="ind-grid">
+      <a href="#" class="ind reveal" style="background-image:url('images/ind-banking.jpg')"><span class="ind__ic"><svg><use href="#i-bank"/></svg></span><h3>Banking</h3><p>Vault CCTV, ATM security &amp; access control</p></a>
+      <a href="#" class="ind reveal" style="background-image:url('images/ind-campus.jpg')"><span class="ind__ic"><svg><use href="#i-campus"/></svg></span><h3>Campus &amp; Education</h3><p>Smart classrooms, PA &amp; campus-wide CCTV</p></a>
+      <a href="#" class="ind reveal" style="background-image:url('images/ind-healthcare.jpg')"><span class="ind__ic"><svg><use href="#i-health"/></svg></span><h3>Healthcare</h3><p>Nurse call, fire safety &amp; patient-area monitoring</p></a>
+      <a href="#" class="ind reveal" style="background-image:url('images/ind-industrial.jpg')"><span class="ind__ic"><svg><use href="#i-factory"/></svg></span><h3>Industrial</h3><p>Perimeter security, automation &amp; networking</p></a>
+      <a href="#" class="ind reveal" style="background-image:url('images/ind-oil-gas.jpg')"><span class="ind__ic"><svg><use href="#i-drop"/></svg></span><h3>Oil &amp; Gas</h3><p>Hazard-zone surveillance &amp; fire detection</p></a>
+      <a href="#" class="ind reveal" style="background-image:url('images/ind-real-estate.jpg')"><span class="ind__ic"><svg><use href="#i-building"/></svg></span><h3>Real Estate</h3><p>Society security, intercom &amp; gate automation</p></a>
+      <a href="#" class="ind reveal" style="background-image:url('images/ind-retail.jpg')"><span class="ind__ic"><svg><use href="#i-bag"/></svg></span><h3>Retail</h3><p>Loss prevention, people counting &amp; POS cameras</p></a>
+      <a href="#" class="ind reveal" style="background-image:url('images/ind-smart-traffic.jpg')"><span class="ind__ic"><svg><use href="#i-traffic"/></svg></span><h3>Smart Traffic</h3><p>ANPR cameras &amp; city surveillance systems</p></a>
+      <a href="#" class="ind reveal" style="background-image:url('images/ind-transport.jpg')"><span class="ind__ic"><svg><use href="#i-bus"/></svg></span><h3>Transport</h3><p>Stations, depots &amp; fleet monitoring</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+<section class="why section" id="why">
+  <div class="container why__grid">
+    <div class="why__text reveal">
+      <span class="eyebrow">Why Choose Adtrix</span>
+      <h2>Protection That Is Planned, Not Patched Together</h2>
+      <p>Security is a commitment, not a one-time sale. Here is what you get when you work with Adtrix Technology:</p>
+      <div class="why__list">
+        <div class="why__item"><span><svg><use href="#i-award"/></svg></span><div><h4>Proven Expertise</h4><p>Skilled engineers for both security and software.</p></div></div>
+        <div class="why__item"><span><svg><use href="#i-layers"/></svg></span><div><h4>End-to-End Solutions</h4><p>Survey, supply, installation and support.</p></div></div>
+        <div class="why__item"><span><svg><use href="#i-cpu"/></svg></span><div><h4>Latest Technology</h4><p>AI analytics, IoT and cloud-ready systems.</p></div></div>
+        <div class="why__item"><span><svg><use href="#i-pen"/></svg></span><div><h4>Custom Designs</h4><p>Solutions sized to your site and budget.</p></div></div>
+        <div class="why__item"><span><svg><use href="#i-headset"/></svg></span><div><h4>Reliable Support</h4><p>Fast service visits and AMC plans.</p></div></div>
+        <div class="why__item"><span><svg><use href="#i-rupee"/></svg></span><div><h4>Transparent Pricing</h4><p>Clear quotations with no hidden costs.</p></div></div>
+      </div>
+    </div>
+    <div class="why__media reveal">
+      <img src="images/engineer.jpg" alt="Adtrix engineer on site">
+      <div class="why__float">
+        <span><svg><use href="#i-shield"/></svg></span>
+        <div><strong>Free Site Survey</strong><small>Anywhere in Lucknow &amp; nearby</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="process section section--alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">How We Work</span>
+      <h2>From Enquiry to Up-and-Running in 4 Steps</h2>
+    </div>
+    <ol class="steps">
+      <li class="step reveal"><span class="step__no">01</span><div class="step__ic"><svg><use href="#i-chat"/></svg></div><h3>Consultation</h3><p>Tell us what you need. We listen, ask the right questions and visit your site.</p></li>
+      <li class="step reveal"><span class="step__no">02</span><div class="step__ic"><svg><use href="#i-pen"/></svg></div><h3>Design &amp; Quote</h3><p>We plan the system layout and share a clear, itemised quotation.</p></li>
+      <li class="step reveal"><span class="step__no">03</span><div class="step__ic"><svg><use href="#i-wrench"/></svg></div><h3>Installation</h3><p>Our certified team installs, configures and tests every component.</p></li>
+      <li class="step reveal"><span class="step__no">04</span><div class="step__ic"><svg><use href="#i-headset"/></svg></div><h3>Support &amp; AMC</h3><p>Training, handover and ongoing maintenance whenever you need it.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<!-- PLACEHOLDER TESTIMONIALS: replace with real client reviews -->
+<section class="testimonials section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Testimonials</span>
+      <h2>What Our Clients Say</h2>
+    </div>
+    <div class="tslider reveal">
+      <div class="tslider__track">
+        <figure class="tcard">
+          <div class="tcard__stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+          <blockquote>"Adtrix installed 64 cameras and biometric access across our hospital without disturbing daily operations. The team was professional, and their support response is excellent."</blockquote>
+          <figcaption><span class="avatar">RS</span><span><strong>Rajeev Srivastava</strong><small>Facility Head, Multi-speciality Hospital</small></span></figcaption>
+        </figure>
+        <figure class="tcard">
+          <div class="tcard__stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+          <blockquote>"They built our ERP and also set up CCTV at all three warehouses. Having one partner for software and security has saved us a lot of time and coordination."</blockquote>
+          <figcaption><span class="avatar">NA</span><span><strong>Neha Agarwal</strong><small>Director, Distribution Company</small></span></figcaption>
+        </figure>
+        <figure class="tcard">
+          <div class="tcard__stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+          <blockquote>"Gate automation, video door phones and intercom for our 200-flat society, all done on time and within budget. Residents feel much safer now."</blockquote>
+          <figcaption><span class="avatar">AM</span><span><strong>Amit Mishra</strong><small>Secretary, Residential Society</small></span></figcaption>
+        </figure>
+        <figure class="tcard">
+          <div class="tcard__stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+          <blockquote>"Smart boards, PA system and campus networking for our school. Teachers adapted quickly thanks to the training Adtrix provided."</blockquote>
+          <figcaption><span class="avatar">SK</span><span><strong>Sunita Kapoor</strong><small>Principal, Senior Secondary School</small></span></figcaption>
+        </figure>
+      </div>
+      <div class="tslider__nav">
+        <button class="tslider__btn" data-dir="-1" aria-label="Previous"><svg><use href="#i-arrow-l"/></svg></button>
+        <button class="tslider__btn" data-dir="1" aria-label="Next"><svg><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= QUOTE CTA ================= -->
+<section class="quote" id="quote">
+  <div class="container quote__grid">
+    <div class="quote__text reveal">
+      <span class="eyebrow eyebrow--light">Get a Free Quote</span>
+      <h2>Secure. Smart. Scalable. Let's Plan Your System Today.</h2>
+      <p>Tell us about your requirement and our experts will get back to you within 24 hours with a free consultation and a customised quotation.</p>
+      <ul class="quote__contacts">
+        <li><svg><use href="#i-phone"/></svg><a href="tel:+918889642916">+91 88896 42916</a></li>
+        <li><svg><use href="#i-mail"/></svg><a href="mailto:adtrixtechnology@gmail.com">adtrixtechnology@gmail.com</a></li>
+      </ul>
+    </div>
+    <form class="qform reveal" onsubmit="event.preventDefault(); this.classList.add('is-sent');">
+      <h3>Request a Callback</h3>
+      <div class="qform__row">
+        <input type="text" placeholder="Your Name" required>
+        <input type="tel" placeholder="Phone Number" required>
+      </div>
+      <input type="email" placeholder="Email Address">
+      <select required>
+        <option value="">Select a Service</option>
+        <optgroup label="ELV &amp; Security">
+          <option>CCTV Surveillance System</option><option>Biometric Attendance &amp; Access Control</option><option>Fire Detection &amp; Alarm System</option><option>Data Networking System</option><option>EPABX &amp; Intercom System</option><option>Metal Detector System</option><option>Gate Automation System</option><option>IT Infrastructure &amp; Server Management</option><option>Public Address System</option><option>Video Door Phone System</option><option>Interactive Display Panels</option>
+        </optgroup>
+        <optgroup label="IT Development">
+          <option>ERP Development</option><option>Web Design &amp; Development</option><option>Mobile App Development</option><option>Security Software Integration</option><option>Digital Marketing</option>
+        </optgroup>
+        <option>Products / Other</option>
+      </select>
+      <textarea rows="3" placeholder="Tell us briefly about your requirement"></textarea>
+      <button class="btn btn--accent btn--block" type="submit">Get My Free Quote <svg class="ic"><use href="#i-arrow"/></svg></button>
+      <p class="qform__ok">Thank you! Our team will call you shortly. (Demo form)</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer" id="contact">
+  <div class="container footer__grid">
+    <div class="footer__about">
+      <a href="#" class="logo logo--light">
+        <span class="logo__text"><strong>ADTRIX</strong><small>Technology</small></span>
+      </a>
+      <p>Adtrix Technology Private Limited delivers electronic security, ELV systems and IT development services to homes, businesses and institutions across India.</p>
+      <div class="social social--footer">
+        <a href="#" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+        <a href="#" aria-label="X / Twitter"><svg><use href="#i-x"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul class="flinks">
+        <li><a href="#">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#products">Products</a></li><li><a href="#industries">Solutions</a></li><li><a href="#quote">Get a Quote</a></li><li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Our Services</h4>
+      <ul class="flinks">
+        <li><a href="#services">CCTV Surveillance</a></li><li><a href="#services">Access Control &amp; Biometrics</a></li><li><a href="#services">Fire Alarm Systems</a></li><li><a href="#services">Networking &amp; IT Infra</a></li><li><a href="#services">ERP Development</a></li><li><a href="#services">Web &amp; Mobile Apps</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact Us</h4>
+      <ul class="fcontact">
+        <li><svg><use href="#i-pin"/></svg><span>2/283 Sector-O, Mansarover,<br>Lucknow (U.P.) – 226012</span></li>
+        <li><svg><use href="#i-phone"/></svg><a href="tel:+918889642916">+91 88896 42916</a></li>
+        <li><svg><use href="#i-mail"/></svg><a href="mailto:adtrixtechnology@gmail.com">adtrixtechnology@gmail.com</a></li>
+        <li><svg><use href="#i-clock"/></svg><span>Mon – Sat : 9:00 AM – 7:00 PM</span></li>
+      </ul>
+      <a class="footer__map" href="https://www.google.com/maps/search/?api=1&query=Sector+O+Mansarover+Lucknow+226012" target="_blank" rel="noopener">View on Google Maps <svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <p>© 2026 Adtrix Technology Private Limited. All rights reserved.</p>
+      <p><a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating buttons -->
+<a class="float-wa" href="https://wa.me/918889642916" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+<button class="to-top" id="toTop" aria-label="Back to top"><svg><use href="#i-up"/></svg></button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

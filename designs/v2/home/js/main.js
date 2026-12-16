@@ -28,6 +28,8 @@
     burger.querySelector("use").setAttribute("href", open ? "#i-close" : "#i-menu");
   }
   if (burger) burger.addEventListener("click", function () { setNav(!nav.classList.contains("is-open")); });
+  var navClose = $(".nav__close");
+  if (navClose) navClose.addEventListener("click", function () { setNav(false); });
   document.addEventListener("click", function (e) {
     if (document.body.classList.contains("nav-open") && !nav.contains(e.target) && !burger.contains(e.target)) setNav(false);
   });
@@ -49,7 +51,7 @@
     $$(".has-drop.is-open").forEach(function (li) { if (!li.contains(e.target)) li.classList.remove("is-open"); });
   });
 
-  /* ---------- Hero slider (V1) ---------- */
+  /* ---------- Hero slider ---------- */
   var slides = $$(".hero__slide");
   if (slides.length > 1) {
     var dotsWrap = $(".hero__dots");

@@ -113,11 +113,16 @@
     </a>
 
     <nav class="nav" id="nav" aria-label="Main">
+      <div class="nav__top">
+        <a href="#" class="logo logo--light" aria-label="Adtrix Technology home"><span class="logo__text"><strong>ADTRIX</strong><small>Technology</small></span></a>
+        <button class="nav__close" aria-label="Close menu"><svg><use href="#i-close"/></svg></button>
+        <p>IT development &amp; electronic security, Lucknow · Pan-India</p>
+      </div>
       <ul class="nav__list">
-        <li><a href="#" class="nav__link is-active">Home</a></li>
-        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#" class="nav__link is-active"><span class="nav__ic"><svg><use href="#i-home"/></svg></span>Home</a></li>
+        <li><a href="#about" class="nav__link"><span class="nav__ic"><svg><use href="#i-users"/></svg></span>About</a></li>
         <li class="has-drop">
-          <button class="nav__link" aria-expanded="false">Products <svg class="ic-sm"><use href="#i-chev"/></svg></button>
+          <button class="nav__link" aria-expanded="false"><span class="nav__ic"><svg><use href="#i-cctv"/></svg></span>Products <svg class="ic-sm"><use href="#i-chev"/></svg></button>
           <div class="drop">
             <ul class="drop__list">
               <li><a href="#products" class="drop__item"><span class="drop__ic"><svg><use href="#i-cctv"/></svg></span><span class="drop__txt"><strong>CCTV Cameras</strong><small>2 MP to 8 MP network cameras</small></span></a></li>
@@ -130,7 +135,7 @@
           </div>
         </li>
         <li class="has-drop">
-          <button class="nav__link" aria-expanded="false">IT Development <svg class="ic-sm"><use href="#i-chev"/></svg></button>
+          <button class="nav__link" aria-expanded="false"><span class="nav__ic"><svg><use href="#i-cpu"/></svg></span>IT Development <svg class="ic-sm"><use href="#i-chev"/></svg></button>
           <div class="drop">
             <ul class="drop__list">
               <li><a href="#services" class="drop__item"><span class="drop__ic"><svg><use href="#i-erp"/></svg></span><span class="drop__txt"><strong>ERP Development</strong><small>Automate workflows on one platform</small></span></a></li>
@@ -143,7 +148,7 @@
           </div>
         </li>
         <li class="has-drop has-drop--mega">
-          <button class="nav__link" aria-expanded="false">ELV Services <svg class="ic-sm"><use href="#i-chev"/></svg></button>
+          <button class="nav__link" aria-expanded="false"><span class="nav__ic"><svg><use href="#i-shield"/></svg></span>ELV Services <svg class="ic-sm"><use href="#i-chev"/></svg></button>
           <div class="drop drop--mega">
             <div class="drop__feature" style="background-image:url('images/hero-elv.jpg')">
               <span class="drop__eyebrow">ELV Services</span>
@@ -171,7 +176,7 @@
           </div>
         </li>
         <li class="has-drop has-drop--mega">
-          <button class="nav__link" aria-expanded="false">Solutions <svg class="ic-sm"><use href="#i-chev"/></svg></button>
+          <button class="nav__link" aria-expanded="false"><span class="nav__ic"><svg><use href="#i-building"/></svg></span>Solutions <svg class="ic-sm"><use href="#i-chev"/></svg></button>
           <div class="drop drop--mega">
             <div class="drop__feature" style="background-image:url('images/ind-industrial.jpg')">
               <span class="drop__eyebrow">Industry Solutions</span>
@@ -196,9 +201,27 @@
             </div>
           </div>
         </li>
-        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li><a href="#contact" class="nav__link"><span class="nav__ic"><svg><use href="#i-mail"/></svg></span>Contact</a></li>
       </ul>
-      <a href="#quote" class="btn btn--primary nav__cta-mobile">Get a Free Quote</a>
+      <div class="nav__bottom">
+        <div class="nav__contact">
+          <a href="tel:+918889642916" class="nav__call"><span><svg><use href="#i-phone"/></svg></span><div><small>Call us now</small><strong>+91 88896 42916</strong></div></a>
+          <div class="nav__quick">
+            <a href="https://wa.me/918889642916" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+            <a href="mailto:adtrixtechnology@gmail.com" aria-label="Email"><svg><use href="#i-mail"/></svg>Email</a>
+          </div>
+        </div>
+        <a href="#quote" class="btn btn--accent btn--block nav__cta-mobile">Get a Free Quote <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <div class="nav__meta">
+          <span><svg class="ic"><use href="#i-clock"/></svg>Mon – Sat · 9 AM – 7 PM</span>
+          <div class="social">
+            <a href="#" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+            <a href="#" aria-label="X / Twitter"><svg><use href="#i-x"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+          </div>
+        </div>
+      </div>
     </nav>
 
     <div class="header__actions">

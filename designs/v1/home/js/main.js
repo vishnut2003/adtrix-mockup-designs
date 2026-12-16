@@ -107,6 +107,50 @@
     });
   }
 
+  /* ---------- Demo forms (mockup only: nothing is sent) ---------- */
+  $$(".demo-form").forEach(function (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      form.classList.add("is-sent");
+      var ok = $(".qform__ok", form);
+      if (ok) ok.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+  });
+
+  var params = new URLSearchParams(window.location.search);
+
+  /* ---------- Product filter (products page, ?cat=cctv) ---------- */
+  var filters = $$(".pfilter");
+  if (filters.length) {
+    var cards = $$("#pgrid .pcard");
+    var setCat = function (cat, push) {
+      if (!filters.some(function (f) { return f.dataset.cat === cat; })) cat = "all";
+      filters.forEach(function (f) {
+        var on = f.dataset.cat === cat;
+        f.classList.toggle("is-active", on);
+        f.setAttribute("aria-selected", String(on));
+      });
+      cards.forEach(function (c) { c.hidden = cat !== "all" && c.dataset.cat !== cat; });
+      if (push && window.history.replaceState) {
+        window.history.replaceState(null, "", cat === "all" ? window.location.pathname : "?cat=" + cat);
+      }
+    };
+    filters.forEach(function (f) { f.addEventListener("click", function () { setCat(f.dataset.cat, true); }); });
+    setCat(params.get("cat") || "all", false);
+  }
+
+  /* ---------- Quote form pre-fill (?service=...&product=...) ---------- */
+  var quoteForm = $("#quoteForm");
+  if (quoteForm) {
+    var svc = params.get("service"), prod = params.get("product");
+    var sel = $("select[name=service]", quoteForm);
+    if (svc && sel) {
+      $$("option", sel).forEach(function (o) { if (o.textContent === svc) o.selected = true; });
+    }
+    var pInput = $("input[name=product]", quoteForm);
+    if (prod && pInput) pInput.value = prod;
+  }
+
   /* ---------- Count-up stats ---------- */
   function countUp(el) {
     var target = Number(el.dataset.count), start = null, dur = 1600;

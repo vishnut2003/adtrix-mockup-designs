@@ -97,7 +97,7 @@ These come from the reference site's navigation. The original page path is in br
 
 ## Pages to mock up
 
-Starting list. Change it to match the reference site's navigation once the service list above is filled in.
+**Status (16 Dec 2026):** the client approved the **V1 "Corporate Light"** home page (`designs/v1/home/`). All pages below are now built from V1. V2 (`designs/v2/`) is kept for reference only. Client feedback is logged in `project-details/feedback.md`, and the items the client must confirm are listed in `project-details/placeholders.md`.
 
 1. **Home**: hero with a clear headline and CTA, short about intro, services overview (all categories), why choose us / process, stats, industries or clients, testimonials, final CTA, footer
 2. **About Us**: company story, mission and vision, directors (Aditya Gupta, Deepak Pandey), values, Lucknow presence
@@ -108,14 +108,13 @@ Starting list. Change it to match the reference site's navigation once the servi
 7. **Contact Us**: contact form (visual only), company phone, email, address, Google Map for Sector-O Mansarover, Lucknow, office hours
 8. **Get a Free Quote**: enquiry form with service dropdown, budget, message
 9. **Privacy Policy**: simple text layout
-
-**Build order:** Home → About → one IT service page → one ELV service page → one Solutions page → Products → Contact → Quote. Once the client approves the templates, fill in the remaining service, solution and industry pages.
+10. Extras added at the user's request: **Terms of Service**, a **404** page and **18 product detail pages**.
 
 The header and footer must be the same on every page. The header holds the logo, the nav with a Services dropdown, and a CTA button. The footer holds the quick links, the services list, contact details and social icons.
 
 ## Design guidelines
 
-- **Brand:** no logo or brand colours have been given yet. Make a clean text or wordmark logo ("ADTRIX" + "Technology") and pick one professional palette (e.g. deep blue/navy with one accent colour). Keep it in CSS variables so it is easy to swap once the client sends a logo or colours.
+- **Brand:** the client's logo is in use. The originals are in `temp/logos/`; the site copies are `images/logo-symbol.png` (header, next to the ADTRIX wordmark) and `images/logo-full.png` (footer, on a white card). The palette matches the logo: logo blue, steel silver and a sky-blue accent, set as CSS variables in `:root` of `style.css`.
 - **Tone:** modern, professional, trustworthy security and technology company. Use imagery of CCTV, surveillance, networking and installation work. Aim the copy at Indian SMBs and businesses (Lucknow / U.P. first, pan-India second).
 - **Consistency:** the same typography, spacing, button styles, card styles and section patterns on every page.
 - **Responsive:** each page must look right on desktop (1440px), tablet (768px) and mobile (375px). The client may look at the mockups on their phone.
@@ -125,20 +124,23 @@ The header and footer must be the same on every page. The header holds the logo,
 ## Technical approach
 
 - Static **HTML + CSS** (plain, or Tailwind via CDN), with a little vanilla JS only for things like the mobile menu, dropdowns and sliders.
-- Suggested structure:
+- Actual structure (site root = `designs/v1/home/`):
   ```
-  /index.html
-  /about.html
-  /services.html
-  /services/<service-slug>.html
-  /contact.html
-  /assets/css/style.css     # shared styles + CSS variables for brand colours
-  /assets/js/main.js
-  /assets/images/
-  /project-details/         # client info (do not edit except to update facts)
+  index.html, about.html                 # hand-written page bodies
+  contact.html, quote.html, privacy-policy.html, terms-of-service.html, 404.html
+  elv-services/<slug>.html   (11)        # generated
+  it-services/<slug>.html    (5)
+  solutions/<slug>.html      (9)
+  products/index.html + products/<slug>.html (18)
+  css/style.css  js/main.js  images/
   ```
-- All links between pages must work when the files are opened locally or put on a simple static host, so the client can click through.
-- Keep the shared header and footer identical across pages. Copy them exactly, since there's no build step.
+- **Generator:** run `python tools/build_site.py` to write every generated page. It also refreshes the shared header, footer and icon set inside the hand-written `index.html` and `about.html`.
+  - Page copy lives in `tools/content/*.py`.
+  - Menus and links come from `tools/content/catalog.py`.
+  - Shared markup is in `tools/partials.py`; templates are in `tools/templates.py` and `tools/templates_pages.py`.
+  - Edit the sources, not the generated HTML, then re-run the script.
+- **Checks:** `python tools/check_links.py` must report OK. It verifies every local link, anchor and icon.
+- All links between pages must work when the files are opened locally or put on a simple static host, so the client can click through. Pages in subfolders use `../` paths.
 
 ## Workflow
 

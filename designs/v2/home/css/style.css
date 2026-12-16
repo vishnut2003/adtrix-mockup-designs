@@ -50,7 +50,7 @@ svg { width: 1em; height: 1em; flex-shrink: 0; }
 
 /* ---------- Buttons ---------- */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 15px 28px; border-radius: 12px; font-family: var(--font-head); font-weight: 600; font-size: .98rem; border: 1px solid transparent; transition: .25s ease; white-space: nowrap; }
-.btn--sm { padding: 11px 20px; font-size: .9rem; }
+.btn--sm { padding: 9px 18px; font-size: .86rem; }
 .btn--block { width: 100%; }
 .btn--grad { background: var(--grad); color: #04101F; box-shadow: 0 10px 30px rgba(0, 209, 255, .25); }
 .btn--grad:hover { transform: translateY(-2px); box-shadow: 0 14px 40px rgba(123, 92, 255, .45); }
@@ -58,8 +58,8 @@ svg { width: 1em; height: 1em; flex-shrink: 0; }
 .btn--line:hover { border-color: var(--cyan); color: var(--cyan); background: rgba(0, 209, 255, .06); }
 
 /* ---------- Top bar ---------- */
-.topbar { background: #04070E; border-bottom: 1px solid var(--line); font-size: .84rem; color: var(--muted); }
-.topbar__inner { display: flex; justify-content: space-between; align-items: center; min-height: 42px; gap: 16px; }
+.topbar { background: #04070E; border-bottom: 1px solid var(--line); font-size: .8rem; color: var(--muted); }
+.topbar__inner { display: flex; justify-content: space-between; align-items: center; min-height: 34px; gap: 16px; }
 .topbar__msg { margin: 0; display: flex; align-items: center; gap: 10px; }
 .topbar__msg a { color: var(--cyan); font-weight: 600; }
 .topbar__info { display: flex; gap: 24px; }
@@ -70,11 +70,11 @@ svg { width: 1em; height: 1em; flex-shrink: 0; }
 /* ---------- Header ---------- */
 .header { position: sticky; top: 0; z-index: 100; background: rgba(7, 11, 20, .78); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--line); transition: background .3s; }
 .header.is-scrolled { background: rgba(7, 11, 20, .95); }
-.header__inner { display: flex; align-items: center; justify-content: space-between; height: 80px; gap: 24px; }
+.header__inner { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 24px; }
 .logo { display: flex; flex-direction: column; line-height: 1; }
-.logo strong { font-family: var(--font-head); font-size: 1.7rem; font-weight: 700; letter-spacing: .08em; color: #fff; }
+.logo strong { font-family: var(--font-head); font-size: 1.45rem; font-weight: 700; letter-spacing: .08em; color: #fff; }
 .logo strong span { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.logo small { font-family: var(--font-head); font-size: .68rem; letter-spacing: .5em; text-transform: uppercase; color: var(--muted); margin-top: 5px; }
+.logo small { font-family: var(--font-head); font-size: .58rem; letter-spacing: .5em; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
 
 .nav__list { display: flex; align-items: center; gap: 2px; }
 .nav__link { display: flex; align-items: center; gap: 6px; white-space: nowrap; padding: 10px 13px; background: none; border: 0; font-family: var(--font-head); font-weight: 500; font-size: .96rem; color: #C3CCDD; border-radius: 10px; transition: .2s; }
@@ -92,7 +92,7 @@ svg { width: 1em; height: 1em; flex-shrink: 0; }
 .has-drop:hover > .drop, .has-drop.is-open > .drop { opacity: 1; visibility: visible; transform: none; }
 .has-drop:hover > .nav__link .ic-sm { transform: rotate(180deg); }
 .header__actions { display: flex; align-items: center; gap: 12px; }
-.burger { display: none; width: 46px; height: 46px; border-radius: 12px; border: 1px solid var(--line-2); background: rgba(255, 255, 255, .04); color: #fff; place-items: center; }
+.burger { display: none; width: 42px; height: 42px; border-radius: 12px; border: 1px solid var(--line-2); background: rgba(255, 255, 255, .04); color: #fff; place-items: center; }
 .burger svg { width: 24px; height: 24px; }
 .nav__cta-mobile { display: none; }
 
@@ -389,7 +389,7 @@ svg { width: 1em; height: 1em; flex-shrink: 0; }
 @media (max-width: 576px) {
   .container { padding: 0 18px; }
   .hide-sm { display: none !important; }
-  .header__inner { height: 70px; }
+  .header__inner { height: 58px; }
   .logo strong { font-size: 1.45rem; }
   .logo small { font-size: .6rem; letter-spacing: .42em; }
   .hero { padding: 56px 0 80px; }

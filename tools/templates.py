@@ -1,6 +1,6 @@
 """Page templates for the V1 inner pages. Each returns a full HTML page."""
 from content.catalog import ELV, IT, SOLUTIONS, PRODUCT_CATS, by_slug
-from partials import e, url, quote_url, page, page_hero, quote_cta, TEL, PHONE, WA, EMAIL
+from partials import e, url, quote_url, enq, page, page_hero, quote_cta, TEL, PHONE, WA, EMAIL
 
 ELV_BY, IT_BY, SOL_BY, CAT_BY = by_slug(ELV), by_slug(IT), by_slug(SOLUTIONS), by_slug(PRODUCT_CATS)
 
@@ -64,7 +64,7 @@ def sidebar(kind, current):
         <h4>Need help choosing?</h4>
         <p>Talk to an Adtrix expert for honest advice and a free site survey.</p>
         <a href="{TEL}" class="side-cta__phone">{icon("i-phone")}{PHONE}</a>
-        <a href="{quote_url(R, name)}" class="btn btn--accent btn--block">Get a Free Quote {icon("i-arrow", "ic")}</a>
+        <a href="{quote_url(R, name)}" class="btn btn--accent btn--block"{enq(service=name)}>Get a Free Quote {icon("i-arrow", "ic")}</a>
       </div>
     </aside>"""
 
@@ -238,7 +238,7 @@ def solution_page(d):
         <h2>{e(d["offer_heading"])}</h2>
         <p>{e(d["offer_text"])}</p>
       </div>
-      <a href="{quote_url(R)}" class="btn btn--accent">Request a Site Survey {icon("i-arrow", "ic")}</a>
+      <a href="{quote_url(R)}" class="btn btn--accent"{enq(title="Book a Free Site Survey")}>Request a Site Survey {icon("i-arrow", "ic")}</a>
     </div>
     <ul class="offer__list reveal">{offers}</ul>
   </div>

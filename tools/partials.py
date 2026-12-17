@@ -46,6 +46,16 @@ def quote_url(R, service=None, product=None):
     return f"{R}quote.html" + ("?" + "&amp;".join(q) if q else "")
 
 
+def enq(service=None, product=None, title=None):
+    """Attributes that make a link open the enquiry popup (main.js).
+    Keep the link's href on quote_url(...) so it still works without JS."""
+    out = " data-enquiry"
+    for key, val in (("service", service), ("product", product), ("title", title)):
+        if val:
+            out += f' data-{key}="{escape(val, quote=True)}"'
+    return out
+
+
 # ---------------------------------------------------------------- head
 def head(title, desc, R):
     return f"""<!DOCTYPE html>
@@ -152,7 +162,7 @@ def header(R, active=""):
               <span class="drop__eyebrow">ELV Services</span>
               <h4>Every low-voltage system, one accountable team</h4>
               <p>We survey, design, install and maintain, so your building systems work together from day one.</p>
-              <a href="{R}quote.html" class="btn btn--accent btn--sm">Book a Free Site Survey <svg class="ic"><use href="#i-arrow"/></svg></a>
+              <a href="{R}quote.html" class="btn btn--accent btn--sm"{enq(title="Book a Free Site Survey")}>Book a Free Site Survey <svg class="ic"><use href="#i-arrow"/></svg></a>
               <a href="{TEL}" class="drop__phone"><svg class="ic"><use href="#i-phone"/></svg>{PHONE}</a>
             </div>
             <div class="drop__main">
@@ -170,7 +180,7 @@ def header(R, active=""):
               <span class="drop__eyebrow">Industry Solutions</span>
               <h4>Security and technology built around your sector</h4>
               <p>Every industry has its own risks. We plan systems that fit your site, your rules and your budget.</p>
-              <a href="{R}contact.html" class="btn btn--accent btn--sm">Talk to an Expert <svg class="ic"><use href="#i-arrow"/></svg></a>
+              <a href="{R}quote.html" class="btn btn--accent btn--sm"{enq(title="Talk to an Expert")}>Talk to an Expert <svg class="ic"><use href="#i-arrow"/></svg></a>
               <a href="{TEL}" class="drop__phone"><svg class="ic"><use href="#i-phone"/></svg>{PHONE}</a>
             </div>
             <div class="drop__main">
@@ -191,7 +201,7 @@ def header(R, active=""):
             <a href="mailto:{EMAIL}" aria-label="Email"><svg><use href="#i-mail"/></svg>Email</a>
           </div>
         </div>
-        <a href="{R}quote.html" class="btn btn--accent btn--block nav__cta-mobile">Get a Free Quote <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a href="{R}quote.html" class="btn btn--accent btn--block nav__cta-mobile"{enq()}>Get a Free Quote <svg class="ic"><use href="#i-arrow"/></svg></a>
         <div class="nav__meta">
           <span><svg class="ic"><use href="#i-clock"/></svg>Mon – Sat · 9 AM – 7 PM</span>
           {_social()}
@@ -200,7 +210,7 @@ def header(R, active=""):
     </nav>
 
     <div class="header__actions">
-      <a href="{R}quote.html" class="btn btn--primary btn--sm header__cta">Get a Free Quote</a>
+      <a href="{R}quote.html" class="btn btn--primary btn--sm header__cta"{enq()}>Get a Free Quote</a>
       <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
     </div>
   </div>
@@ -264,6 +274,75 @@ def footer(R):
 <!-- Floating buttons -->
 <a class="float-wa" href="{WA}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg><use href="#i-wa"/></svg></a>
 <button class="to-top" id="toTop" aria-label="Back to top"><svg><use href="#i-up"/></svg></button>
+
+""" + enquiry_modal(R)
+
+
+def enquiry_modal(R):
+    """Enquiry popup: centred modal on desktop, bottom sheet on mobile (see main.js)."""
+    return f"""<!-- ================= ENQUIRY POPUP ================= -->
+<div class="enq" id="enquiry" role="dialog" aria-modal="true" aria-labelledby="enqTitle" hidden>
+  <div class="enq__backdrop" data-enq-close></div>
+  <div class="enq__panel">
+    <span class="enq__handle" aria-hidden="true"></span>
+    <button class="enq__close" type="button" aria-label="Close" data-enq-close><svg><use href="#i-close"/></svg></button>
+    <aside class="enq__aside" style="background-image:url('{R}images/hero-elv.jpg')">
+      <div class="enq__aside-in">
+        <span class="enq__eyebrow">Free Consultation</span>
+        <h3>Security &amp; IT experts, one call away.</h3>
+        <ul class="enq__ticks">
+          <li><svg><use href="#i-clock"/></svg>Reply within 24 hours</li>
+          <li><svg><use href="#i-shield"/></svg>Free site survey in Lucknow</li>
+          <li><svg><use href="#i-check"/></svg>No-obligation, itemised quote</li>
+        </ul>
+        <div class="enq__reach">
+          <a href="{TEL}"><svg><use href="#i-phone"/></svg><span><small>Call us</small>{PHONE}</span></a>
+          <a href="{WA}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span><small>WhatsApp</small>Chat now</span></a>
+        </div>
+      </div>
+    </aside>
+    <form class="enq__form demo-form">
+      <div class="enq__head">
+        <span class="enq__kicker"><i></i>Experts online · Mon – Sat</span>
+        <h3 id="enqTitle">Get a Free Quote</h3>
+        <p class="enq__sub">Share a few details and our expert will call you back.</p>
+        <p class="enq__chip" hidden><svg><use href="#i-box"/></svg><span></span></p>
+        <ul class="enq__trust">
+          <li><svg><use href="#i-clock"/></svg>24-hr reply</li>
+          <li><svg><use href="#i-shield"/></svg>Free survey</li>
+          <li><svg><use href="#i-check"/></svg>No obligation</li>
+        </ul>
+      </div>
+      <div class="enq__fields">
+        <div class="enq__row">
+          <label><span>Your Name</span><span class="enq__in"><svg><use href="#i-users"/></svg><input type="text" name="name" placeholder="Your name" autocomplete="name" required></span></label>
+          <label><span>Phone</span><span class="enq__in"><svg><use href="#i-phone"/></svg><input type="tel" name="phone" placeholder="Phone no." autocomplete="tel" required></span></label>
+        </div>
+        <label><span>Service</span><span class="enq__in"><svg><use href="#i-layers"/></svg><select name="service" required>
+          <option value="">Select a service or product</option>
+          {service_options()}
+        </select></span></label>
+        <label><span>Message</span><span class="enq__in enq__in--area"><svg><use href="#i-chat"/></svg><textarea name="message" rows="2" placeholder="Briefly, what do you need?"></textarea></span></label>
+        <div class="enq__via" role="radiogroup" aria-label="Preferred way to contact you">
+          <span>Reach me on</span>
+          <div class="enq__seg">
+            <label><input type="radio" name="enq-via" checked><span><svg><use href="#i-phone"/></svg>Call</span></label>
+            <label class="enq__seg-wa"><input type="radio" name="enq-via"><span><svg><use href="#i-wa"/></svg>WhatsApp</span></label>
+          </div>
+        </div>
+        <button class="btn btn--block enq__submit" type="submit">Get My Free Quote <svg class="ic"><use href="#i-arrow"/></svg></button>
+        <p class="enq__note"><svg><use href="#i-lock"/></svg><span>Your details stay private. See our <a href="{R}privacy-policy.html">Privacy Policy</a>.</span></p>
+        <p class="enq__alt"><span>Prefer to talk?</span><a href="{TEL}"><svg><use href="#i-phone"/></svg>{PHONE}</a></p>
+      </div>
+      <div class="enq__done">
+        <span class="enq__done-ic"><svg><use href="#i-check"/></svg></span>
+        <h3>Thank you!</h3>
+        <p>Your enquiry has been received. Our team will call you within 24 hours.<br><small>(Demo form: nothing is sent.)</small></p>
+        <button class="btn btn--primary" type="button" data-enq-close>Close</button>
+      </div>
+    </form>
+  </div>
+</div>
 
 """
 

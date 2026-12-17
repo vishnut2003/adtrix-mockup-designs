@@ -139,6 +139,7 @@ The header and footer must be the same on every page. The header holds the logo,
   - Menus and links come from `tools/content/catalog.py`.
   - Shared markup is in `tools/partials.py`; templates are in `tools/templates.py` and `tools/templates_pages.py`.
   - Edit the sources, not the generated HTML, then re-run the script.
+- **Enquiry popup:** its markup is `enquiry_modal()` in `tools/partials.py`, added to every page through the footer. Behaviour is in `js/main.js`, styles in the "Enquiry popup" section of `style.css`. A button opens it if it has `data-enquiry` (in templates use `enq(service, product, title)`). Keep its `href` on `quote.html` as the no-JS fallback.
 - **Checks:** `python tools/check_links.py` must report OK. It verifies every local link, anchor and icon.
 - All links between pages must work when the files are opened locally or put on a simple static host, so the client can click through. Pages in subfolders use `../` paths.
 

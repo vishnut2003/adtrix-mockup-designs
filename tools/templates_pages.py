@@ -2,7 +2,7 @@
 from urllib.parse import quote as urlq
 
 from content.catalog import ELV, IT, PRODUCT_CATS, by_slug
-from partials import (e, url, quote_url, page, page_hero, quote_cta, service_options,
+from partials import (e, url, quote_url, enq, page, page_hero, quote_cta, service_options,
                       TEL, PHONE, WA, EMAIL, MAPS)
 from templates import icon, checklist
 
@@ -39,7 +39,7 @@ def pcard(R, p):
           <div class="chips">{chips}</div>
           <div class="pcard__actions">
             <a href="{url(R, 'prod', p['slug'])}" class="btn btn--outline btn--sm">View Details</a>
-            <a href="{quote_url(R, c['name'], p['name'])}" class="btn btn--primary btn--sm">Get Price</a>
+            <a href="{quote_url(R, c['name'], p['name'])}" class="btn btn--primary btn--sm"{enq(c['name'], p['name'], "Get the Best Price")}>Get Price</a>
           </div>
         </div>
       </article>"""
@@ -117,7 +117,7 @@ def product_page(p, products):
       <p class="lead">{e(p['desc'])}</p>
       {checklist(p['features'])}
       <div class="pd__actions">
-        <a href="{quote_url(R, c['name'], p['name'])}" class="btn btn--primary">Get Best Price {icon('i-arrow', 'ic')}</a>
+        <a href="{quote_url(R, c['name'], p['name'])}" class="btn btn--primary"{enq(c['name'], p['name'], "Get the Best Price")}>Get Best Price {icon('i-arrow', 'ic')}</a>
         <a href="{wa}" class="btn btn--wa" target="_blank" rel="noopener">{icon('i-wa', 'ic')}Enquire on WhatsApp</a>
       </div>
       <a href="{TEL}" class="pd__call">{icon('i-phone')}<span><small>Prefer to talk?</small><strong>{PHONE}</strong></span></a>
@@ -240,7 +240,7 @@ def contact_page():
         <h2>Need a Detailed Quotation?</h2>
         <p>Use our quote form to share your requirement, budget and timeline in one go.</p>
       </div>
-      <a href="quote.html" class="btn btn--accent">Get a Free Quote {icon('i-arrow', 'ic')}</a>
+      <a href="quote.html" class="btn btn--accent"{enq()}>Get a Free Quote {icon('i-arrow', 'ic')}</a>
     </div>
   </div>
 </section>

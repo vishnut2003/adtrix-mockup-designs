@@ -117,6 +117,94 @@
     });
   });
 
+  /* ---------- Enquiry popup (modal on desktop, bottom sheet on mobile) ---------- */
+  var enq = $("#enquiry");
+  if (enq) {
+    var enqPanel = $(".enq__panel", enq);
+    var enqForm = $(".enq__form", enq);
+    var enqTitle = $("#enqTitle", enq);
+    var enqChip = $(".enq__chip", enq);
+    var enqSel = $("select[name=service]", enq);
+    var enqOpener = null, enqTimer;
+    var focusables = function () {
+      return $$("a[href], button, input, select, textarea", enqPanel).filter(function (el) { return el.offsetParent !== null && !el.disabled; });
+    };
+    var openEnq = function (trigger) {
+      enqOpener = trigger || null;
+      var d = trigger ? trigger.dataset : {};
+      enqTitle.textContent = d.title || "Get a Free Quote";
+      enqForm.classList.remove("is-sent");
+      enqForm.style.minHeight = "";
+      if (d.service) {
+        $$("option", enqSel).forEach(function (o) { o.selected = o.textContent === d.service; });
+      } else if (!enqSel.value) {
+        enqSel.selectedIndex = 0;
+      }
+      enqChip.hidden = !d.product;
+      $("span", enqChip).textContent = d.product || "";
+      setNav(false);
+      clearTimeout(enqTimer);
+      enq.hidden = false;
+      document.body.classList.add("enq-open");
+      requestAnimationFrame(function () { requestAnimationFrame(function () { enq.classList.add("is-open"); }); });
+      // focus the first field after the slide-in, without the page jumping
+      enqTimer = setTimeout(function () {
+        var first = $("input[name=name]", enq);
+        if (first && !sheetMode.matches) first.focus({ preventScroll: true });
+        else enqPanel.focus({ preventScroll: true });
+      }, 320);
+    };
+    var closeEnq = function () {
+      if (enq.hidden) return;
+      enq.classList.remove("is-open");
+      enqPanel.style.transform = "";
+      document.body.classList.remove("enq-open");
+      clearTimeout(enqTimer);
+      enqTimer = setTimeout(function () { enq.hidden = true; }, 380);
+      if (enqOpener) enqOpener.focus({ preventScroll: true });
+    };
+    enqPanel.setAttribute("tabindex", "-1");
+    // keep the panel the same height when the thank-you message replaces the fields
+    // (capture phase: runs before the shared demo-form handler adds .is-sent)
+    enqForm.addEventListener("submit", function () { enqForm.style.minHeight = enqForm.offsetHeight + "px"; }, true);
+
+    document.addEventListener("click", function (e) {
+      var t = e.target.closest("[data-enquiry]");
+      if (t) { e.preventDefault(); openEnq(t); return; }
+      if (e.target.closest("[data-enq-close]")) { e.preventDefault(); closeEnq(); }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (enq.hidden) return;
+      if (e.key === "Escape") { closeEnq(); return; }
+      if (e.key !== "Tab") return;
+      var f = focusables();
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && (document.activeElement === first || document.activeElement === enqPanel)) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+
+    /* swipe down on the handle / heading to close the bottom sheet */
+    var startY = null, dy = 0, sheetMode = window.matchMedia("(max-width: 760px)");
+    var dragZone = function (el) { return el.closest(".enq__handle, .enq__head, .enq__done"); };
+    enqPanel.addEventListener("touchstart", function (e) {
+      if (!sheetMode.matches || !dragZone(e.target) || e.touches.length !== 1) return;
+      startY = e.touches[0].clientY; dy = 0;
+      enqPanel.classList.add("is-dragging");
+    }, { passive: true });
+    enqPanel.addEventListener("touchmove", function (e) {
+      if (startY === null) return;
+      dy = Math.max(0, e.touches[0].clientY - startY);
+      enqPanel.style.transform = "translateY(" + dy + "px)";
+    }, { passive: true });
+    enqPanel.addEventListener("touchend", function () {
+      if (startY === null) return;
+      startY = null;
+      enqPanel.classList.remove("is-dragging");
+      if (dy > 90) closeEnq(); else enqPanel.style.transform = "";
+    });
+  }
+
   var params = new URLSearchParams(window.location.search);
 
   /* ---------- Product filter (products page, ?cat=cctv) ---------- */
